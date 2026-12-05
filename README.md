@@ -1,16 +1,4 @@
-# Voice AI Deployment Kit — Hatch Forward Deployed Engineer (Voice AI) Simulation
-
-Proof project for the **Hatch — Forward Deployed Engineer (Voice AI)**
-application, verified live Dec 1, 2026 on Hatch's Ashby board:
-https://jobs.ashbyhq.com/hatch/ed801333-2dc9-4bba-9bff-0ec38a2b05b1
-
-> **SIMULATION — read this first.** This repo shows how a voice agent
-> would be deployed for a home-services client, using synthetic data.
-> There is no Hatch account, no phone system, and no real call here.
-> Nothing in this repo is a Hatch deployment, and nothing in it claims
-> Hatch production experience. The fictional client (Blue Ridge Heating
-> & Air, Richmond, VA), callers, customers, jobs, and appointment slots
-> are all synthetic.
+# Voice AI Deployment Kit — Voice AI Deployment Simulation
 
 ## What it is
 
@@ -63,6 +51,20 @@ the agent and scored on outcome, lead qualification (service, urgency,
 service area), booking correctness, and grounding. No replay ever
 executes a booking or an escalation; the synthetic CRM file is
 snapshotted before and after to prove nothing changed.
+
+## Background
+
+Proof project for the **Hatch — Forward Deployed Engineer (Voice AI)**
+application, verified live Dec 1, 2026 on Hatch's Ashby board:
+https://jobs.ashbyhq.com/hatch/ed801333-2dc9-4bba-9bff-0ec38a2b05b1
+
+> **SIMULATION — read this first.** This repo shows how a voice agent
+> would be deployed for a home-services client, using synthetic data.
+> There is no Hatch account, no phone system, and no real call here.
+> Nothing in this repo is a Hatch deployment, and nothing in it claims
+> Hatch production experience. The fictional client (Blue Ridge Heating
+> & Air, Richmond, VA), callers, customers, jobs, and appointment slots
+> are all synthetic.
 
 ## Verified numbers (re-run from a clean shell, Dec 1, 2026)
 
