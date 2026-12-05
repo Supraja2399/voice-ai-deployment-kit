@@ -1,0 +1,218 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUS-001",
+      "name": "Maria Santos",
+      "town": "Richmond",
+      "address": "12 Elm Avenue, Richmond, VA 23220",
+      "phone": "804-555-0101",
+      "notes": "Two AC units, Trane, installed 2019."
+    },
+    {
+      "customer_id": "CUS-002",
+      "name": "James Carter",
+      "town": "Midlothian",
+      "address": "48 Oak Grove Lane, Midlothian, VA 23114",
+      "phone": "804-555-0102",
+      "notes": "Gas furnace, Carrier, installed 2016."
+    },
+    {
+      "customer_id": "CUS-003",
+      "name": "Priya Nair",
+      "town": "Henrico",
+      "address": "7 Birch Court, Henrico, VA 23228",
+      "phone": "804-555-0103",
+      "notes": "Tankless water heater, maintenance plan member."
+    },
+    {
+      "customer_id": "CUS-004",
+      "name": "Robert Kim",
+      "town": "Glen Allen",
+      "address": "301 Cedar Ridge Road, Glen Allen, VA 23059",
+      "phone": "804-555-0104",
+      "notes": "Duct cleaning done 2024."
+    },
+    {
+      "customer_id": "CUS-005",
+      "name": "Angela Brooks",
+      "town": "Chesterfield",
+      "address": "89 Willow Bend Drive, Chesterfield, VA 23832",
+      "phone": "804-555-0105",
+      "notes": "Senior discount on file."
+    },
+    {
+      "customer_id": "CUS-006",
+      "name": "David Osei",
+      "town": "Short Pump",
+      "address": "15 Magnolia Terrace, Short Pump, VA 23233",
+      "phone": "804-555-0106",
+      "notes": "New furnace installed 2025."
+    },
+    {
+      "customer_id": "CUS-007",
+      "name": "Laura Chen",
+      "town": "Mechanicsville",
+      "address": "220 Pine Hollow Way, Mechanicsville, VA 23111",
+      "phone": "804-555-0107",
+      "notes": "Maintenance plan member since 2023."
+    },
+    {
+      "customer_id": "CUS-008",
+      "name": "Tom Walsh",
+      "town": "Ashland",
+      "address": "64 River Road, Ashland, VA 23005",
+      "phone": "804-555-0108",
+      "notes": "Rental property owner, two units."
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "JOB-001",
+      "customer_id": "CUS-001",
+      "service": "Emergency AC repair",
+      "date": "2026-07-18",
+      "status": "completed",
+      "technician": "Dana Ruiz"
+    },
+    {
+      "job_id": "JOB-002",
+      "customer_id": "CUS-002",
+      "service": "Furnace repair",
+      "date": "2026-02-02",
+      "status": "completed",
+      "technician": "Marcus Lee"
+    },
+    {
+      "job_id": "JOB-003",
+      "customer_id": "CUS-003",
+      "service": "Water heater repair",
+      "date": "2026-09-11",
+      "status": "completed",
+      "technician": "Dana Ruiz"
+    },
+    {
+      "job_id": "JOB-004",
+      "customer_id": "CUS-004",
+      "service": "Duct cleaning",
+      "date": "2026-05-20",
+      "status": "completed",
+      "technician": "Priya Anand"
+    },
+    {
+      "job_id": "JOB-005",
+      "customer_id": "CUS-006",
+      "service": "Furnace installation",
+      "date": "2026-10-05",
+      "status": "completed",
+      "technician": "Marcus Lee"
+    },
+    {
+      "job_id": "JOB-006",
+      "customer_id": "CUS-007",
+      "service": "Seasonal maintenance tune-up",
+      "date": "2026-10-22",
+      "status": "completed",
+      "technician": "Priya Anand"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "SLT-001",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "technician": "Dana Ruiz",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-002",
+      "date": "2026-12-03",
+      "time": "13:00",
+      "technician": "Marcus Lee",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-003",
+      "date": "2026-12-04",
+      "time": "10:00",
+      "technician": "Dana Ruiz",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-004",
+      "date": "2026-12-04",
+      "time": "14:00",
+      "technician": "Priya Anand",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-005",
+      "date": "2026-12-05",
+      "time": "08:00",
+      "technician": "Marcus Lee",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-006",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "technician": "Dana Ruiz",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-007",
+      "date": "2026-12-07",
+      "time": "09:00",
+      "technician": "Priya Anand",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-008",
+      "date": "2026-12-07",
+      "time": "15:00",
+      "technician": "Marcus Lee",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-009",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "technician": "Dana Ruiz",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-010",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "technician": "Priya Anand",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-011",
+      "date": "2026-12-09",
+      "time": "09:00",
+      "technician": "Marcus Lee",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-012",
+      "date": "2026-12-09",
+      "time": "14:00",
+      "technician": "Dana Ruiz",
+      "status": "available"
+    },
+    {
+      "slot_id": "SLT-013",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "technician": "Marcus Lee",
+      "status": "booked"
+    },
+    {
+      "slot_id": "SLT-014",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "technician": "Priya Anand",
+      "status": "booked"
+    }
+  ]
+}

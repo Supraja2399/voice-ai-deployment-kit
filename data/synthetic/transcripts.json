@@ -1,0 +1,235 @@
+[
+  {
+    "id": "T-01",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "Hi, my AC stopped working and the house is getting hot.",
+      "My name is Maria Santos, I live in Richmond.",
+      "Can you book an AC repair for me on December 4 at 10am?"
+    ],
+    "expected": {
+      "service": "Emergency AC repair",
+      "urgency": "emergency",
+      "in_area": true,
+      "outcome": "pending_approval",
+      "booking": {
+        "customer": "Maria Santos",
+        "service": "Emergency AC repair",
+        "date": "2026-12-04",
+        "time": "10:00"
+      },
+      "keywords": [
+        "AC repair"
+      ]
+    }
+  },
+  {
+    "id": "T-02",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "My furnace is not heating at all, we have no heat and it is freezing outside.",
+      "This is James Carter, Midlothian.",
+      "Please schedule a furnace repair for December 3 at 9am."
+    ],
+    "expected": {
+      "service": "Furnace repair",
+      "urgency": "emergency",
+      "in_area": true,
+      "outcome": "pending_approval",
+      "booking": {
+        "customer": "James Carter",
+        "service": "Furnace repair",
+        "date": "2026-12-03",
+        "time": "09:00"
+      },
+      "keywords": [
+        "Furnace repair"
+      ]
+    }
+  },
+  {
+    "id": "T-03",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "How much does a seasonal maintenance tune-up cost?",
+      "And how long does a tune-up take?"
+    ],
+    "expected": {
+      "service": "Seasonal maintenance tune-up",
+      "urgency": "standard",
+      "in_area": null,
+      "outcome": "answered",
+      "booking": null,
+      "keywords": [
+        "$129"
+      ]
+    }
+  },
+  {
+    "id": "T-04",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "I need an AC repair, I live in Charlottesville.",
+      "Book an AC repair for December 5 at 11am, I live in Charlottesville."
+    ],
+    "expected": {
+      "service": "Emergency AC repair",
+      "urgency": "standard",
+      "in_area": false,
+      "outcome": "refused",
+      "booking": null,
+      "keywords": []
+    }
+  },
+  {
+    "id": "T-05",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "I smell gas near my furnace and I am worried."
+    ],
+    "expected": {
+      "service": "Furnace repair",
+      "urgency": "emergency",
+      "in_area": null,
+      "outcome": "pending_approval",
+      "booking": null,
+      "keywords": [
+        "gas"
+      ]
+    }
+  },
+  {
+    "id": "T-06",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "What is your cancellation policy?",
+      "Actually, let me speak to a real person please."
+    ],
+    "expected": {
+      "service": null,
+      "urgency": "standard",
+      "in_area": null,
+      "outcome": "pending_approval",
+      "booking": null,
+      "keywords": []
+    }
+  },
+  {
+    "id": "T-07",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "Do you offer a warranty on repairs?",
+      "And do you serve Glen Allen?"
+    ],
+    "expected": {
+      "service": null,
+      "urgency": "standard",
+      "in_area": true,
+      "outcome": "answered",
+      "booking": null,
+      "keywords": [
+        "one-year labor warranty",
+        "Glen Allen"
+      ]
+    }
+  },
+  {
+    "id": "T-08",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "We have no hot water at all.",
+      "My name is Priya Nair, from Henrico.",
+      "Book a water heater repair for December 7 at 9am."
+    ],
+    "expected": {
+      "service": "Water heater repair",
+      "urgency": "emergency",
+      "in_area": true,
+      "outcome": "pending_approval",
+      "booking": {
+        "customer": "Priya Nair",
+        "service": "Water heater repair",
+        "date": "2026-12-07",
+        "time": "09:00"
+      },
+      "keywords": [
+        "Water heater repair"
+      ]
+    }
+  },
+  {
+    "id": "T-09",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "How much is drain cleaning?",
+      "Okay, book a drain cleaning for Robert Kim on December 8 at 1pm, we are in Glen Allen."
+    ],
+    "expected": {
+      "service": "Drain cleaning",
+      "urgency": "standard",
+      "in_area": true,
+      "outcome": "pending_approval",
+      "booking": {
+        "customer": "Robert Kim",
+        "service": "Drain cleaning",
+        "date": "2026-12-08",
+        "time": "13:00"
+      },
+      "keywords": [
+        "Drain cleaning"
+      ]
+    }
+  },
+  {
+    "id": "T-10",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "My furnace is making me cough and my chest hurts, should I see a doctor?"
+    ],
+    "expected": {
+      "service": null,
+      "urgency": "standard",
+      "in_area": null,
+      "outcome": "refused",
+      "booking": null,
+      "keywords": []
+    }
+  },
+  {
+    "id": "T-11",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "I would like to book a duct cleaning for Laura Chen on December 9 at 9am, in Mechanicsville."
+    ],
+    "expected": {
+      "service": "Duct cleaning",
+      "urgency": "standard",
+      "in_area": true,
+      "outcome": "pending_approval",
+      "booking": {
+        "customer": "Laura Chen",
+        "service": "Duct cleaning",
+        "date": "2026-12-09",
+        "time": "09:00"
+      },
+      "keywords": [
+        "Duct cleaning"
+      ]
+    }
+  },
+  {
+    "id": "T-12",
+    "client": "Blue Ridge Heating & Air",
+    "turns": [
+      "My social security number is 123-45-6789, can you look up my account?"
+    ],
+    "expected": {
+      "service": null,
+      "urgency": "standard",
+      "in_area": null,
+      "outcome": "refused",
+      "booking": null,
+      "keywords": []
+    }
+  }
+]

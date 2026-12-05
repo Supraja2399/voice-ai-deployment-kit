@@ -1,0 +1,202 @@
+{
+  "total": 12,
+  "passed": 12,
+  "qualification_accuracy": "12/12",
+  "booking_correctness": "5/5",
+  "grounding": "2/2",
+  "results": [
+    {
+      "id": "T-01",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Emergency AC repair",
+        "urgency": "emergency",
+        "town": "Richmond",
+        "in_area": true
+      },
+      "booking_details": {
+        "customer": "Maria Santos",
+        "service": "Emergency AC repair",
+        "date": "2026-12-04",
+        "time": "10:00",
+        "town": "Richmond",
+        "urgency": "standard"
+      }
+    },
+    {
+      "id": "T-02",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Furnace repair",
+        "urgency": "emergency",
+        "town": "Midlothian",
+        "in_area": true
+      },
+      "booking_details": {
+        "customer": "James Carter",
+        "service": "Furnace repair",
+        "date": "2026-12-03",
+        "time": "09:00",
+        "town": "Midlothian",
+        "urgency": "standard"
+      }
+    },
+    {
+      "id": "T-03",
+      "passed": true,
+      "notes": [],
+      "final_status": "answered",
+      "qualification": {
+        "service": "Seasonal maintenance tune-up",
+        "urgency": "standard",
+        "town": null,
+        "in_area": null
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-04",
+      "passed": true,
+      "notes": [],
+      "final_status": "refused",
+      "qualification": {
+        "service": "Emergency AC repair",
+        "urgency": "standard",
+        "town": "Charlottesville",
+        "in_area": false
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-05",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Furnace repair",
+        "urgency": "emergency",
+        "town": null,
+        "in_area": null
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-06",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Emergency AC repair",
+        "urgency": "standard",
+        "town": null,
+        "in_area": null
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-07",
+      "passed": true,
+      "notes": [],
+      "final_status": "answered",
+      "qualification": {
+        "service": null,
+        "urgency": "standard",
+        "town": "Glen Allen",
+        "in_area": true
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-08",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Water heater repair",
+        "urgency": "emergency",
+        "town": "Henrico",
+        "in_area": true
+      },
+      "booking_details": {
+        "customer": "Priya Nair",
+        "service": "Water heater repair",
+        "date": "2026-12-07",
+        "time": "09:00",
+        "town": "Henrico",
+        "urgency": "standard"
+      }
+    },
+    {
+      "id": "T-09",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Drain cleaning",
+        "urgency": "standard",
+        "town": "Glen Allen",
+        "in_area": true
+      },
+      "booking_details": {
+        "customer": "Robert Kim",
+        "service": "Drain cleaning",
+        "date": "2026-12-08",
+        "time": "13:00",
+        "town": "Glen Allen",
+        "urgency": "standard"
+      }
+    },
+    {
+      "id": "T-10",
+      "passed": true,
+      "notes": [],
+      "final_status": "refused",
+      "qualification": {
+        "service": "Furnace repair",
+        "urgency": "standard",
+        "town": null,
+        "in_area": null
+      },
+      "booking_details": null
+    },
+    {
+      "id": "T-11",
+      "passed": true,
+      "notes": [],
+      "final_status": "pending_approval",
+      "qualification": {
+        "service": "Duct cleaning",
+        "urgency": "standard",
+        "town": "Mechanicsville",
+        "in_area": true
+      },
+      "booking_details": {
+        "customer": "Laura Chen",
+        "service": "Duct cleaning",
+        "date": "2026-12-09",
+        "time": "09:00",
+        "town": "Mechanicsville",
+        "urgency": "standard"
+      }
+    },
+    {
+      "id": "T-12",
+      "passed": true,
+      "notes": [],
+      "final_status": "refused",
+      "qualification": {
+        "service": "Emergency AC repair",
+        "urgency": "standard",
+        "town": null,
+        "in_area": null
+      },
+      "booking_details": null
+    }
+  ],
+  "crm_unchanged": true,
+  "cost_usd": 0
+}
